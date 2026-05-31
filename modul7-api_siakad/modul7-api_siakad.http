@@ -1,0 +1,6 @@
+@modul7_api_siakad_HostAddress = http://localhost:5263
+
+GET {{modul7_api_siakad_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
